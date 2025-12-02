@@ -12,7 +12,7 @@ public class Main {
             peso = sc.nextDouble();
 
             if (!calculo_envios.validarPeso(peso)) {
-                System.out.println("❌ Peso inválido. Debe ser mayor a 0 y hasta 50 kg.");
+                System.out.println("Peso inválido. Debe ser mayor a 0 y hasta 50 kg.");
             }
 
         } while (!calculo_envios.validarPeso(peso));
